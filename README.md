@@ -15,12 +15,14 @@ Copy each complete folder under `skills/` to your Codex skill directory, for exa
 Example requests:
 
 ```text
-Use $charlie-setup-vault to create a schoolwork vault at D:\Study\Year3.
+Use $charlie-setup-vault to create a schoolwork vault at `./Study/Year3`.
 Use $charlie-setup-module for ELEC362, Digital Electronics I, aliases 数字电路1 and 数电.
-Use $charlie-update-module-files for ELEC362. Preview the import first; my Lecture 1a/1b files and shared examples are in D:\Downloads\Lecture1. If the same deck serves L2 and L3, declare L2 as primary and L3 as shared.
+Use $charlie-update-module-files for ELEC362. Preview the import first; my Lecture 1a/1b files and shared examples are in `./Downloads/Lecture1`. If the same deck serves L2 and L3, declare L2 as primary and L3 as shared.
 Use $teach-me-charlie to learn Karnaugh maps one step at a time.
 Use $grill-me-charlie to test whether I can apply the same method under changed conditions.
 ```
+
+The paths above are examples relative to the current working directory; replace them with paths appropriate for your setup.
 
 The setup skill asks for confirmation of the actual vault path before writing. Your study vault is a separate directory from this skill repository. `CONTENT.md` is the entry; the single root `Todo.md` tracks tasks and assessments. School originals remain below `Sources/Original/`; AI assignment breakdowns go in `Assignments/An/`.
 

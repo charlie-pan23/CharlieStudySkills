@@ -1,6 +1,6 @@
 # First-stage implementation decisions
 
-Product requirements: `D:/AgentNotes/StudySkillsDev/.scratch/charlie-study/skill-design/spec.md`.
+Product requirements and implementation boundaries are summarized in this document and the skill references under `skills/`.
 
 The repository contains three standalone skill bundles. `shared/charlie_tools.py` is the canonical implementation; `scripts/build_skills.py` places identical copies, the source helper/license and vault contract inside each skill. This avoids an installed skill depending on an uninstalled sibling or an absolute development path. Generated bundles are checked for drift.
 
